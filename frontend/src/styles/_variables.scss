@@ -1,0 +1,30 @@
+// frontend/src/styles/_variables.scss
+
+// Breakpoints
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-large: 1440px;
+
+// Premium Dark Theme Colors
+$color-bg-base: #09090b;      
+$color-bg-surface: #18181b;   
+$color-bg-elevated: #27272a;  
+
+$color-text-primary: #fafafa;
+$color-text-secondary: #a1a1aa;
+$color-text-muted: #71717a;
+
+// Accent Colors
+$color-accent: #6366f1;       
+$color-accent-hover: #4f46e5;
+$color-border: #27272a;
+
+// Semantic
+$color-success: #10b981; 
+$color-warning: #f59e0b; 
+$color-danger:  #ef4444; 
+
+$font-ui: 'Inter', system-ui, sans-serif;
+$font-mono: 'JetBrains Mono', monospace;
+
+$transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
